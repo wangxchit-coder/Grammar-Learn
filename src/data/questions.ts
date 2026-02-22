@@ -1,0 +1,148 @@
+import { Difficulty, GrammarPoint, Question } from "../types";
+
+export const questionBank: Question[] = [
+  {
+    id: "1",
+    sentence: "______ tired, she still finished the report.",
+    options: [
+      { id: "a", text: "Although" },
+      { id: "b", text: "Because" },
+      { id: "c", text: "But" },
+      { id: "d", text: "If" },
+    ],
+    correctId: "a",
+    difficulty: Difficulty.Intermediate,
+    grammarPoint: GrammarPoint.AdverbialClause,
+    explanation: {
+      rule: "Although 引导让步状语从句，意为“尽管”。",
+      example: "Although it was raining, we went out.",
+      commonMistake: "不要在 Although 引导的句子中再使用 but。",
+    },
+  },
+  {
+    id: "2",
+    sentence: "The boy ______ is playing football is my brother.",
+    options: [
+      { id: "a", text: "which" },
+      { id: "b", text: "who" },
+      { id: "c", text: "whose" },
+      { id: "d", text: "whom" },
+    ],
+    correctId: "b",
+    difficulty: Difficulty.Beginner,
+    grammarPoint: GrammarPoint.RelativeClause,
+    explanation: {
+      rule: "who 引导定语从句，先行词为人且在从句中作主语。",
+      example: "The girl who is singing is my sister.",
+      commonMistake: "which 用于先行词为物的情况。",
+    },
+  },
+  {
+    id: "3",
+    sentence: "I want ______ to the park this afternoon.",
+    options: [
+      { id: "a", text: "go" },
+      { id: "b", text: "going" },
+      { id: "c", text: "to go" },
+      { id: "d", text: "gone" },
+    ],
+    correctId: "c",
+    difficulty: Difficulty.Beginner,
+    grammarPoint: GrammarPoint.NonFinite,
+    explanation: {
+      rule: "want 后面接不定式 to do 作宾语。",
+      example: "I want to buy a new book.",
+      commonMistake: "误用 want doing 或 want do。",
+    },
+  },
+  {
+    id: "4",
+    sentence: "He was late ______ the heavy rain.",
+    options: [
+      { id: "a", text: "because" },
+      { id: "b", text: "because of" },
+      { id: "c", text: "as" },
+      { id: "d", text: "since" },
+    ],
+    correctId: "b",
+    difficulty: Difficulty.Beginner,
+    grammarPoint: GrammarPoint.Conjunction,
+    explanation: {
+      rule: "because of 后面接名词或名词短语；because 后面接从句。",
+      example: "I stayed home because of the cold weather.",
+      commonMistake: "在名词短语前误用 because。",
+    },
+  },
+  {
+    id: "5",
+    sentence: "______ your homework, and you can watch TV.",
+    options: [
+      { id: "a", text: "Finish" },
+      { id: "b", text: "Finishing" },
+      { id: "c", text: "To finish" },
+      { id: "d", text: "Finished" },
+    ],
+    correctId: "a",
+    difficulty: Difficulty.Intermediate,
+    grammarPoint: GrammarPoint.Tense,
+    explanation: {
+      rule: "祈使句 + and + 陈述句（一般将来时），表示“如果...就...”。",
+      example: "Work hard, and you will succeed.",
+      commonMistake: "误用非谓语动词开头。",
+    },
+  },
+  {
+    id: "6",
+    sentence: "This is the place ______ I was born.",
+    options: [
+      { id: "a", text: "which" },
+      { id: "b", text: "that" },
+      { id: "c", text: "where" },
+      { id: "d", text: "when" },
+    ],
+    correctId: "c",
+    difficulty: Difficulty.Intermediate,
+    grammarPoint: GrammarPoint.RelativeClause,
+    explanation: {
+      rule: "where 引导定语从句，先行词为地点且在从句中作地点状语。",
+      example: "The house where they live is very old.",
+      commonMistake: "误用 which，除非从句中缺少宾语或主语。",
+    },
+  },
+  {
+    id: "7",
+    sentence: "I don't know ______ he will come or not.",
+    options: [
+      { id: "a", text: "if" },
+      { id: "b", text: "whether" },
+      { id: "c", text: "that" },
+      { id: "d", text: "what" },
+    ],
+    correctId: "b",
+    difficulty: Difficulty.Intermediate,
+    grammarPoint: GrammarPoint.AdverbialClause,
+    explanation: {
+      rule: "whether ... or not 是固定搭配，表示“是否”。",
+      example: "I wonder whether it will rain or not.",
+      commonMistake: "if 通常不直接与 or not 连用。",
+    },
+  },
+  {
+    id: "8",
+    sentence: "______ the book, he went to bed.",
+    options: [
+      { id: "a", text: "Read" },
+      { id: "b", text: "Reading" },
+      { id: "c", text: "To read" },
+      { id: "d", text: "Having read" },
+    ],
+    correctId: "d",
+    difficulty: Difficulty.Advanced,
+    grammarPoint: GrammarPoint.NonFinite,
+    explanation: {
+      rule: "现在分词的完成式 Having done 表示动作发生在主句动作之前。",
+      example: "Having finished his work, he went home.",
+      commonMistake: "误用一般式 Reading，表示动作同时发生。",
+    },
+  },
+];
